@@ -32,5 +32,5 @@ TypeScript, React, Rust, Python, Node.js, n8n, Cloudflare, Supabase, SQLite, dan
 
 ## Kontak
 
-- Email: dikriana3@gmail.com
+- Email: dikriana789@gmail.com
 - Portofolio: [dikri.pages.dev](https://dikri.pages.dev/)
