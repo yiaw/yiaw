@@ -1,36 +1,44 @@
-# Halo, saya Dikriana
+<p align="center"><img src="assets/logo.svg" alt="yiaw centipede logo" width="96"></p>
 
-Mahasiswa Teknik Informatika semester 7 di Universitas Muhammadiyah Sukabumi, tinggal di Sukabumi. Saya suka membangun sesuatu sampai bisa dibuka dan dicoba orang lain, lalu memamerkannya apa adanya: yang live silakan dibuka, yang demo berlabel contoh dengan jujur.
+# Hi, I am Dikriana
 
-Portofolio lengkap: [dikri.pages.dev](https://dikri.pages.dev/)
+Seventh-semester Informatics student at Universitas Muhammadiyah Sukabumi, based in Sukabumi, Indonesia. I build things until other people can open and try them, then show them as they are: live work is open to visit, demos are labeled as demos.
 
-## Karya pilihan
+![Portfolio](https://img.shields.io/badge/portfolio-dikri.pages.dev-2A9D8F?style=flat-square) ![Indonesia](https://img.shields.io/badge/based_in-Indonesia-16324F?style=flat-square)
 
-- **[Kedatangan](https://kedatangan.my.id/)**: undangan digital 6 tema yang live dan dipakai acara sungguhan, RSVP, ucapan, nama tamu personal, Google Maps.
-- **[SETORG Tender](https://setorg.app)**: layanan intelijen tender pemerintah, menyaring paket tender yang layak dikejar perusahaan dari data LPSE, lengkap dengan laporan dan skor kecocokan.
-- **Orkestra Multi-Agen AI**: sistem yang mengoordinasikan puluhan agen AI sebagai satu komputer kerja, lengkap dengan log realtime dan verifikasi bukti.
-- **Berdua**: aplikasi chat dan video call pribadi web dan Android, WebRTC dengan enkripsi ujung ke ujung.
-- **Platform Data Tender Indonesia**: kolektor data tender pemerintah dari belasan LPSE jadi laporan pasar dan skor kecocokan.
-- **Bara**: browser desktop ringan Rust dan WebView2 untuk laptop 8 GB.
-- **[SundaLang](https://github.com/yiaw/SundaLang)**: bahasa pemrograman berbahasa Sunda loma Sukabumi, interpreter asli Lexer ke Parser ke Interpreter, lengkap dengan REPL.
-- **[Demo Landing Page UMKM Sukabumi](https://demo-umkm-sukabumi.ikerunt.workers.dev/)** dan **[demo chatbot toko](https://demo-umkm-sukabumi.ikerunt.workers.dev/chatbot-toko/)**: contoh website dan chatbot usaha lokal, berlabel demo dengan jelas.
-- **[DDBMS E-Commerce](https://github.com/yiaw/ddbms-ecommerce)**: database terdistribusi dengan sharding, replikasi, dan pola Saga.
-- **[PoolScout](https://github.com/yiaw/poolscout)**: skor risiko pool Solana yang bisa dijelaskan, read-only tanpa trading.
+Full portfolio: [dikri.pages.dev](https://dikri.pages.dev/)
 
-## Alat open source
+## Featured work
 
-- **[chatbot-faq-umkm](https://github.com/yiaw/chatbot-faq-umkm)**: chatbot FAQ katalog dan ringkasan order ke WhatsApp. [Demo live](https://yiaw.github.io/chatbot-faq-umkm/)
-- **[landing-umkm-template](https://github.com/yiaw/landing-umkm-template)**: template landing page UMKM mobile-first dari satu file config. [Demo live](https://yiaw.github.io/landing-umkm-template/)
-- **[kalkulator-harga-jasa](https://yiaw.github.io/kalkulator-harga-jasa/)**: kalkulator harga jasa, ringkasan penawaran siap kirim WhatsApp.
-- **[agent-receipt](https://github.com/yiaw/agent-receipt)**: tanda terima kerja agen AI yang bisa diverifikasi.
-- **[agent-skill-sync](https://github.com/yiaw/agent-skill-sync)**: sinkronisasi file skill agen AI dari GitHub dengan verifikasi hash.
-- **[n8n-workflow-umkm](https://github.com/yiaw/n8n-workflow-umkm)**: workflow n8n siap impor untuk chatbot FAQ dan pencatatan order.
+- **[Kedatangan](https://kedatangan.my.id/)**: six-theme digital wedding invitation, live and used for real events, with RSVP, guest wishes, personalized guest names, and Google Maps.
+- **[SETORG Tender](https://setorg.app)**: government tender intelligence that screens LPSE tender packages worth pursuing, with reports and fit scores.
+- **Multi-Agent AI Orchestra**: coordinates dozens of AI agents as one working computer, with realtime logs and evidence verification.
+- **Berdua**: private web and Android chat and video call app, WebRTC with end-to-end encryption.
+- **Indonesian Tender Data Platform**: collects government tender data from a dozen-plus LPSE portals into market reports and fit scores.
+- **Bara**: lightweight Rust and WebView2 desktop browser for an 8 GB laptop.
+- **[SundaLang](https://github.com/yiaw/SundaLang)**: a programming language in Sukabumi Sundanese, with a real Lexer to Parser to Interpreter pipeline and a REPL.
+- **[UMKM Sukabumi landing page demo](https://demo-umkm-sukabumi.ikerunt.workers.dev/)** and **[shop chatbot demo](https://demo-umkm-sukabumi.ikerunt.workers.dev/chatbot-toko/)**: example local-business website and chatbot, clearly labeled as demos.
+- **[DDBMS E-Commerce](https://github.com/yiaw/ddbms-ecommerce)**: distributed database with sharding, replication, and the Saga pattern.
+- **[PoolScout](https://github.com/yiaw/poolscout)**: explainable Solana pool risk scoring, read-only, no trading.
 
-## Alat yang dipakai
+## Open-source tools
 
-TypeScript, React, Rust, Python, Node.js, n8n, Cloudflare, Supabase, SQLite, dan fondasi IT Support dari magang di Diskominfo Kota Sukabumi.
+- **[chatbot-faq-umkm](https://github.com/yiaw/chatbot-faq-umkm)**: catalog FAQ chatbot with order summaries to WhatsApp. [Live demo](https://yiaw.github.io/chatbot-faq-umkm/)
+- **[landing-umkm-template](https://github.com/yiaw/landing-umkm-template)**: mobile-first UMKM landing page template from one config file. [Live demo](https://yiaw.github.io/landing-umkm-template/)
+- **[kalkulator-harga-jasa](https://yiaw.github.io/kalkulator-harga-jasa/)**: service price calculator with a WhatsApp-ready quote summary.
+- **[agent-receipt](https://github.com/yiaw/agent-receipt)**: verifiable work receipts for AI agents.
+- **[agent-skill-sync](https://github.com/yiaw/agent-skill-sync)**: syncs AI agent skill files from GitHub with hash verification.
+- **[n8n-workflow-umkm](https://github.com/yiaw/n8n-workflow-umkm)**: import-ready n8n workflows for FAQ chatbots and order logging.
 
-## Kontak
+## Tools I use
+
+TypeScript, React, Rust, Python, Node.js, n8n, Cloudflare, Supabase, SQLite, and an IT Support foundation from an internship at Diskominfo Kota Sukabumi.
+
+## Contact
 
 - Email: dikriana789@gmail.com
-- Portofolio: [dikri.pages.dev](https://dikri.pages.dev/)
+- Portfolio: [dikri.pages.dev](https://dikri.pages.dev/)
+
+## License
+
+MIT for the contents of this profile repository. See [LICENSE](LICENSE). Linked projects carry their own licenses in their repositories.

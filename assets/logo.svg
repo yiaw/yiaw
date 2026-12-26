@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-label="Kelabang sederhana">
+  <rect width="240" height="240" rx="48" fill="#111827"/>
+  <g stroke="#F59E0B" stroke-width="7" stroke-linecap="round" fill="none">
+    <path d="M64 150l-26 22M84 166l-18 28M110 176l-8 30M138 172l4 30M162 156l16 26M178 132l26 18"/>
+    <path d="M58 128 30 118M72 108 46 92M96 96 76 74M124 92l-10-26M150 96l2-28M172 108l16-24"/>
+  </g>
+  <path d="M52 142c28-44 84-58 126-34" fill="none" stroke="#F8FAFC" stroke-width="30" stroke-linecap="round"/>
+  <g stroke="#111827" stroke-width="6" stroke-linecap="round">
+    <path d="M78 118l8 18M106 106l4 20M134 104v20M160 110l-6 18"/>
+  </g>
+  <circle cx="186" cy="112" r="24" fill="#F8FAFC"/>
+  <circle cx="194" cy="106" r="6" fill="#DC2626"/>
+  <path d="M200 94c12-14 24-18 34-16M204 108c16-6 28-4 36 2" fill="none" stroke="#F59E0B" stroke-width="7" stroke-linecap="round"/>
+</svg>
