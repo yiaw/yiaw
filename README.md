@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/logo.svg" alt="yiaw centipede logo" width="96"></p>
+<p align="center"><img src="assets/logo.png" alt="yiaw centipede logo" width="160"></p>
 
 # Hi, I am Dikriana
 
