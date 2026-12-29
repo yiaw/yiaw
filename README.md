@@ -2,7 +2,7 @@
 
 # Hi, I am Dikriana
 
-Seventh-semester Informatics student at Universitas Muhammadiyah Sukabumi, based in Sukabumi, Indonesia. I build web products and AI tools, and I label every project by its real status: released work you can install or open, demos labeled as demos, and unfinished work labeled in development.
+Seventh-semester Informatics student at Universitas Muhammadiyah Sukabumi, based in Sukabumi, Indonesia. I build web products and AI tools, and I am open to remote internships in product engineering, AI automation, and Rust desktop/CLI. I build and I label every project by its real status: released work you can install or open, demos labeled as demos, and unfinished work labeled in development.
 
 ![Portfolio](https://img.shields.io/badge/portfolio-dikri.pages.dev-2A9D8F?style=flat-square) ![Indonesia](https://img.shields.io/badge/based_in-Indonesia-16324F?style=flat-square)
 
@@ -12,8 +12,8 @@ Full portfolio: [dikri.pages.dev](https://dikri.pages.dev/)
 
 - **[Hampa](https://github.com/yiaw/hampa)** — released. Lightweight Windows browser in Rust on WebView2, built for 8 GB laptops, with an installer and checksummed releases.
 - **[agent-skill-sync](https://github.com/yiaw/agent-skill-sync)** — released. Syncs AI agent `SKILL.md` files from GitHub into local skill folders, with hash verification and update checks.
-- **[SETORG Muse](https://github.com/yiaw/setorg-muse)** — open source, in development. Command center for coordinating many AI agents from one screen, with an offline demo and bring-your-own backend adapter.
-- **[Duan](https://github.com/yiaw/duan)** — open source, in development. Chat for two people with no accounts and no phone numbers, end-to-end encrypted, self-hosted on Cloudflare.
+- **[Mugen](https://github.com/yiaw/mugen)** — open source, in development. Command center for coordinating many AI agents from one screen, with an offline demo and bring-your-own backend adapter.
+- **[Duan](https://github.com/yiaw/duan)** — open source, in development. Chat for two people with no accounts and no phone numbers, messages encrypted on-device with a shared room key, self-hosted on Cloudflare.
 - **[Hiji](https://github.com/yiaw/hiji)** — released. Rust CLI that merges two git repositories into one with both commit histories preserved.
 - **[chatbot-faq-umkm](https://github.com/yiaw/chatbot-faq-umkm)** — live demo. Rule-based FAQ chatbot for Indonesian small businesses: catalog, cart, and WhatsApp order summaries. [Try it](https://yiaw.github.io/chatbot-faq-umkm/)
 
@@ -22,7 +22,7 @@ Full portfolio: [dikri.pages.dev](https://dikri.pages.dev/)
 - **Kedatangan** — digital wedding invitation platform, still in development and not finished yet: six themes, RSVP, guest wishes, and personalized guest names are being built and tested. It is not a finished live product.
 - **[SETORG](https://setorg.app)** — B2B AI services for Indonesian businesses, starting with government tender intelligence and AI visibility audits. The website is up; the service itself is still in development and pilot preparation.
 - **Multi-Agent AI Orchestra** — private experiment coordinating many AI agents as one working computer, with realtime logs and evidence verification.
-- **Berdua** — private web and Android chat and video call app for two people, WebRTC with end-to-end encryption, still being tested on real phones.
+- **Berdua** — private web and Android chat and video call app for two people, WebRTC, encryption by design, still being verified on real phones.
 
 ## More open-source tools
 
