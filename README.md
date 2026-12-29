@@ -2,7 +2,7 @@
 
 # Hi, I am Dikriana
 
-Seventh-semester Informatics student at Universitas Muhammadiyah Sukabumi, based in Sukabumi, Indonesia. I build things until other people can open and try them, then show them as they are: live work is open to visit, demos are labeled as demos.
+Seventh-semester Informatics student at Universitas Muhammadiyah Sukabumi, based in Sukabumi, Indonesia. I build web products and AI tools, and I label every project by its real status: released work you can install or open, demos labeled as demos, and unfinished work labeled in development.
 
 ![Portfolio](https://img.shields.io/badge/portfolio-dikri.pages.dev-2A9D8F?style=flat-square) ![Indonesia](https://img.shields.io/badge/based_in-Indonesia-16324F?style=flat-square)
 
@@ -10,25 +10,29 @@ Full portfolio: [dikri.pages.dev](https://dikri.pages.dev/)
 
 ## Featured work
 
-- **[Kedatangan](https://kedatangan.my.id/)**: six-theme digital wedding invitation, live and used for real events, with RSVP, guest wishes, personalized guest names, and Google Maps.
-- **[SETORG Tender](https://setorg.app)**: government tender intelligence that screens LPSE tender packages worth pursuing, with reports and fit scores.
-- **Multi-Agent AI Orchestra**: coordinates dozens of AI agents as one working computer, with realtime logs and evidence verification.
-- **Berdua**: private web and Android chat and video call app, WebRTC with end-to-end encryption.
-- **Indonesian Tender Data Platform**: collects government tender data from a dozen-plus LPSE portals into market reports and fit scores.
-- **Bara**: lightweight Rust and WebView2 desktop browser for an 8 GB laptop.
-- **[SundaLang](https://github.com/yiaw/SundaLang)**: a programming language in Sukabumi Sundanese, with a real Lexer to Parser to Interpreter pipeline and a REPL.
-- **[UMKM Sukabumi landing page demo](https://demo-umkm-sukabumi.ikerunt.workers.dev/)** and **[shop chatbot demo](https://demo-umkm-sukabumi.ikerunt.workers.dev/chatbot-toko/)**: example local-business website and chatbot, clearly labeled as demos.
-- **[DDBMS E-Commerce](https://github.com/yiaw/ddbms-ecommerce)**: distributed database with sharding, replication, and the Saga pattern.
-- **[PoolScout](https://github.com/yiaw/poolscout)**: explainable Solana pool risk scoring, read-only, no trading.
+- **[Hampa](https://github.com/yiaw/hampa)** — released. Lightweight Windows browser in Rust on WebView2, built for 8 GB laptops, with an installer and checksummed releases.
+- **[agent-skill-sync](https://github.com/yiaw/agent-skill-sync)** — released. Syncs AI agent `SKILL.md` files from GitHub into local skill folders, with hash verification and update checks.
+- **[SETORG Muse](https://github.com/yiaw/setorg-muse)** — open source, in development. Command center for coordinating many AI agents from one screen, with an offline demo and bring-your-own backend adapter.
+- **[Duan](https://github.com/yiaw/duan)** — open source, in development. Chat for two people with no accounts and no phone numbers, end-to-end encrypted, self-hosted on Cloudflare.
+- **[Hiji](https://github.com/yiaw/hiji)** — released. Rust CLI that merges two git repositories into one with both commit histories preserved.
+- **[chatbot-faq-umkm](https://github.com/yiaw/chatbot-faq-umkm)** — live demo. Rule-based FAQ chatbot for Indonesian small businesses: catalog, cart, and WhatsApp order summaries. [Try it](https://yiaw.github.io/chatbot-faq-umkm/)
 
-## Open-source tools
+## In development
 
-- **[chatbot-faq-umkm](https://github.com/yiaw/chatbot-faq-umkm)**: catalog FAQ chatbot with order summaries to WhatsApp. [Live demo](https://yiaw.github.io/chatbot-faq-umkm/)
+- **Kedatangan** — digital wedding invitation platform, still in development and not finished yet: six themes, RSVP, guest wishes, and personalized guest names are being built and tested. It is not a finished live product.
+- **[SETORG](https://setorg.app)** — B2B AI services for Indonesian businesses, starting with government tender intelligence and AI visibility audits. The website is up; the service itself is still in development and pilot preparation.
+- **Multi-Agent AI Orchestra** — private experiment coordinating many AI agents as one working computer, with realtime logs and evidence verification.
+- **Berdua** — private web and Android chat and video call app for two people, WebRTC with end-to-end encryption, still being tested on real phones.
+
+## More open-source tools
+
 - **[landing-umkm-template](https://github.com/yiaw/landing-umkm-template)**: mobile-first UMKM landing page template from one config file. [Live demo](https://yiaw.github.io/landing-umkm-template/)
-- **[kalkulator-harga-jasa](https://yiaw.github.io/kalkulator-harga-jasa/)**: service price calculator with a WhatsApp-ready quote summary.
+- **[kalkulator-harga-jasa](https://github.com/yiaw/kalkulator-harga-jasa)**: freelance service price calculator with a WhatsApp-ready quote summary. [Live demo](https://yiaw.github.io/kalkulator-harga-jasa/)
 - **[agent-receipt](https://github.com/yiaw/agent-receipt)**: verifiable work receipts for AI agents.
-- **[agent-skill-sync](https://github.com/yiaw/agent-skill-sync)**: syncs AI agent skill files from GitHub with hash verification.
 - **[n8n-workflow-umkm](https://github.com/yiaw/n8n-workflow-umkm)**: import-ready n8n workflows for FAQ chatbots and order logging.
+- **[SundaLang](https://github.com/yiaw/SundaLang)**: a programming language in Sukabumi Sundanese, with a real Lexer to Parser to Interpreter pipeline and a REPL.
+- **[DDBMS E-Commerce](https://github.com/yiaw/ddbms-ecommerce)**: distributed database coursework with sharding, replication, and the Saga pattern.
+- **[PoolScout](https://github.com/yiaw/poolscout)**: explainable Solana pool risk scoring, read-only, no trading.
 
 ## Tools I use
 
