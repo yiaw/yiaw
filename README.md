@@ -32,7 +32,8 @@ Empat pull request merged di proyek eksternal: [NousResearch/hermes-agent](https
 
 ## Sertifikat
 
-- **Dicoding Indonesia (Desember 2026):** Belajar Dasar Pemrograman JavaScript; Belajar Dasar Pemrograman Web; Belajar Membuat Front-End Web untuk Pemula; Memulai Pemrograman dengan Python. - **Dicoding Indonesia (Desember 2025):** Belajar Dasar AI.
+- **Dicoding Indonesia (Desember 2026):** Belajar Dasar Pemrograman JavaScript; Belajar Dasar Pemrograman Web; Belajar Membuat Front-End Web untuk Pemula; Memulai Pemrograman dengan Python.
+- **Dicoding Indonesia (Desember 2025):** Belajar Dasar AI.
 - **LinkedIn (Desember 2026):** Python Automation and Testing.
 
 ## Statistik GitHub
