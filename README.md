@@ -1,30 +1,23 @@
-<p align="center"><img src="assets/centipede.gif" alt="Animated centipede from the portfolio" width="420"></p>
+<p align="center"><img src="assets/centipede.gif" alt="Animated centipede from the portfolio" width="240"></p>
 
-# Dikriana — I build tools you can verify
+# Dikriana
 
-I design and ship software end to end: **Rust** desktop and CLI tools, **Python and Selenium** automation, **web applications**, and **AI workflows** that remove repetitive work. Everything below links to the work itself — open it, run it, read the code.
+Software developer working with Rust, Python, and TypeScript. I build desktop and CLI tools, test automation, web applications, and AI workflows.
 
 ## Selected work
 
-| Project | What it shows | Evidence |
-| --- | --- | --- |
-| [Hampa](https://github.com/yiaw/hampa) | A lightweight Windows browser in Rust and WebView2: tabs, history, bookmarks, search, dark mode | [Release](https://github.com/yiaw/hampa/releases) |
-| Dikripedia | Interactive portfolio presenting projects, timeline, and contact in one place, built with TypeScript, React, and Astro | [Live site](https://dikri.is-a.dev/) |
-| [agent-skill-sync](https://github.com/yiaw/agent-skill-sync) | Keeps AI agent skills in sync across harnesses from a single source of truth | [Repository](https://github.com/yiaw/agent-skill-sync) |
-| [libra](https://github.com/yiaw/libra) | CLI that measures whether a prompt change actually improves agent output | [Repository](https://github.com/yiaw/libra) |
-| [agora](https://github.com/yiaw/agora) | CLI for running panel discussions between AI agents | [Repository](https://github.com/yiaw/agora) |
+- **[Hampa](https://github.com/yiaw/hampa)** — A lightweight Windows browser built with Rust and WebView2, with tabs, history, bookmarks, search, and dark mode. ([Release](https://github.com/yiaw/hampa/releases/tag/v1.0.1))
+- **[Dikripedia](https://dikri.is-a.dev/)** — Interactive portfolio built with TypeScript, React, and Astro.
+- **[agent-skill-sync](https://github.com/yiaw/agent-skill-sync)** — Keeps AI agent skills in sync across harnesses from a single source of truth.
+- **[libra](https://github.com/yiaw/libra)** — CLI for measuring whether a prompt change improves agent output.
+- **[agora](https://github.com/yiaw/agora)** — CLI for running panel discussions between AI agents.
 
 ## Open-source contributions
 
-Four pull requests merged into external projects, through other maintainers' review:
-
-- [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) — bug-report format and command documentation
-- [NousResearch/hermes-agent-self-evolution](https://github.com/NousResearch/hermes-agent-self-evolution) — unit tests for skill evolution
-- [openclaw/clawhub](https://github.com/openclaw/clawhub) — documentation and test fixes
-- [is-a-dev/register](https://github.com/is-a-dev/register) — the dikri.is-a.dev subdomain
+Merged pull requests to [seleniumbase/SeleniumBase](https://github.com/seleniumbase/SeleniumBase/pull/4787), [browser-use/browser-use](https://github.com/browser-use/browser-use/pull/5302), [microsoft/playwright](https://github.com/microsoft/playwright/pull/42017), and [microsoft/playwright-python](https://github.com/microsoft/playwright-python/pull/3134).
 
 ## Certificates
 
-- **LinkedIn** (Dec 2026) — Python Automation and Testing
-- **Dicoding** (Dec 2026) — Cloud and Generative AI on AWS; Building Generative AI Apps with Microsoft Azure; Data Science with Microsoft Fabric; Project Management Fundamentals
+- **LinkedIn** (Dec 2026) — Python Automation and Testing; Selenium Essential Training; Python: Working with Files and Directories; Microsoft Azure Machine Learning
+- **Dicoding** (Dec 2026) — AI Engineer; Gen AI Engineer; Machine Learning; Cloud and Gen AI on AWS; JavaScript; Back-End with JavaScript; Front-End Web for Beginners; Basic Web Programming; Programming Logic 101; Developer Tools; Data Science
 - **Dicoding** (Dec 2025) — AI Fundamentals
