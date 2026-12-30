@@ -1,54 +1,80 @@
 <p align="center"><img src="assets/centipede.gif" alt="Animated centipede from the portfolio" width="420"></p>
 
-# Hi, I am Dikriana
+# Halo, saya Dikriana
 
-I build Rust tools, web products, and AI automation — from zero to hero, one verified level at a time. I am open to remote internships in product engineering, AI automation, and Rust desktop/CLI. I build and I label every project by its real status: released work you can install or open, demos labeled as demos, and unfinished work labeled in development.
+**Mahasiswa Informatika · Rust · Python & Selenium · Web · Otomasi AI**
 
-![Portfolio](https://img.shields.io/badge/portfolio-dikri.pages.dev-2A9D8F?style=flat-square) ![Indonesia](https://img.shields.io/badge/based_in-Indonesia-16324F?style=flat-square)
+Saya membangun tool Rust, produk web, dan otomasi berbasis AI dari nol, lalu melabeli setiap proyek sesuai status nyatanya: rilis yang bisa dibuka atau dipasang, demo yang disebut demo, dan pekerjaan yang belum selesai disebut dalam pengembangan. Saya belum mengklaim pengalaman magang atau kerja profesional; bukti yang saya tampilkan adalah proyek, kontribusi open source, dan sertifikat di bawah ini.
 
-Full portfolio: [dikri.pages.dev](https://dikri.pages.dev/)
+[![Portofolio](https://img.shields.io/badge/portofolio-dikri.pages.dev-2A9D8F?style=flat-square)](https://dikri.pages.dev/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-dikriana-0A66C2?style=flat-square)](https://www.linkedin.com/in/dikriana) [![Indonesia](https://img.shields.io/badge/Indonesia-remote--friendly-lightgrey?style=flat-square)](https://dikri.pages.dev/)
 
-## Featured work
+Portofolio lengkap: [dikri.pages.dev](https://dikri.pages.dev/)
 
-- **[Hampa](https://github.com/yiaw/hampa)** — released. Lightweight Windows browser in Rust on WebView2, built for 8 GB laptops, with an installer and checksummed releases.
-- **[agent-skill-sync](https://github.com/yiaw/agent-skill-sync)** — released. Syncs AI agent `SKILL.md` files from GitHub into local skill folders, with hash verification and update checks.
-- **[Mugen](https://github.com/yiaw/mugen)** — open source, in development. Command center for coordinating many AI agents from one screen, with an offline demo and bring-your-own backend adapter.
-- **[Duan](https://github.com/yiaw/duan)** — open source, in development. Chat for two people with no accounts and no phone numbers, messages encrypted on-device with a shared room key, self-hosted on Cloudflare.
-- **[Hiji](https://github.com/yiaw/hiji)** — released. Rust CLI that merges two git repositories into one with both commit histories preserved.
-- **[chatbot-faq-umkm](https://github.com/yiaw/chatbot-faq-umkm)** — live demo. Rule-based FAQ chatbot for Indonesian small businesses: catalog, cart, and WhatsApp order summaries. [Try it](https://yiaw.github.io/chatbot-faq-umkm/)
+## Ringkasan peran
 
-## Open-source contributions
+| Aspek | Keterangan |
+| --- | --- |
+| Peran saat ini | Mahasiswa Informatika yang membangun portofolio melalui proyek nyata dan kontribusi open source |
+| Fokus utama | Aplikasi desktop/CLI dengan Rust, otomasi dan pengujian web dengan Python + Selenium, produk web, dan workflow otomasi AI |
+| Cara bekerja | Membangun bertahap, memverifikasi hasil, dan menulis status proyek secara jujur |
+| Arah peran | Product engineering, AI automation, Rust desktop/CLI, dan QA automation |
+| Terbuka untuk | Peluang magang remote dan kolaborasi proyek yang sesuai dengan fokus di atas |
 
-- **[WinRust](https://github.com/HuhDept/WinRust)** (20k+ stars, Rust Windows shell) — opened the issue requesting an Indonesian UI language ([#4763](https://github.com/HuhDept/WinRust/issues/4763)), reviewed the resulting translation PR as a native speaker ([#4839](https://github.com/HuhDept/WinRust/pull/4839)), and sent a code fix for mailto URL validation ([#4886](https://github.com/HuhDept/WinRust/pull/4886)).
-- **[Baileys](https://github.com/WhiskeySockets/Baileys)** (WhatsApp library) — helping bring the documentation to Indonesian ([#3528](https://github.com/WhiskeySockets/Baileys/issues/3528)).
-- **[SpeakStill](https://github.com/speakstill/speakstill)** (AAC text-to-speech) — native-speaker review of the Indonesian urgent phrases ([#20](https://github.com/speakstill/speakstill/issues/20)).
+## Stack spesifik
 
-## In development
+| Area | Teknologi | Bukti penggunaan |
+| --- | --- | --- |
+| Rust | Rust, WebView2, Ratatui, CLI/TUI | Hampa sebagai browser Windows yang sudah dirilis; Hermes Agent TUI sebagai antarmuka terminal |
+| Python & Selenium | Python, Selenium, otomasi browser, pengujian web | Sertifikat Python Automation and Testing dari Dicoding Indonesia; fokus otomasi dan QA |
+| Web | TypeScript, React, Astro, HTML, CSS, JavaScript, PHP, MySQL | Dikripedia sebagai portofolio live dan Sistem Akademik sebagai aplikasi web akademik |
+| Otomasi AI | API kompatibel OpenAI, workflow prompt, tooling agen AI | ChatAI sebagai demo live chat AI dan Hermes Agent TUI |
+| Tools & deployment | Git, GitHub, Linux, Cloudflare Pages, Vercel | Repositori publik, pull request open source, dan situs portofolio yang terdeploy |
 
-- **Kedatangan** — digital wedding invitation platform, still in development and not finished yet: six themes, RSVP, guest wishes, and personalized guest names are being built and tested. It is not a finished live product.
-- **[SETORG](https://setorg.app)** — B2B AI services for Indonesian businesses, starting with government tender intelligence and AI visibility audits. The website is up; the service itself is still in development and pilot preparation.
-- **Multi-Agent AI Orchestra** — private experiment coordinating many AI agents as one working computer, with realtime logs and evidence verification.
-- **Berdua** — private web and Android chat and video call app for two people, WebRTC, encryption by design, still being verified on real phones.
+## Proyek unggulan
 
-## More open-source tools
+| Proyek | Status | Ringkasan | Stack |
+| --- | --- | --- | --- |
+| [Hampa](https://github.com/yiaw/hampa) | Rilis | Browser Windows ringan berbasis WebView2 dengan tab, riwayat, bookmark, pencarian, dan mode gelap | Rust |
+| [Dikripedia](https://dikri.pages.dev/) | Live | Portofolio interaktif berisi proyek, timeline, dan kontak | TypeScript, Astro, React |
+| [ChatAI](https://github.com/yiaw/chatai) | Demo live | Aplikasi chat AI dengan riwayat percakapan dan dukungan API kompatibel OpenAI | Web, AI |
+| [Hermes Agent TUI](https://github.com/yiaw/hermes-agent-tui) | Dalam pengembangan | Antarmuka terminal untuk workflow agen AI | Rust, Ratatui |
+| [Sistem Akademik](https://github.com/yiaw/sistem-akademik) | Proyek web | Aplikasi akademik untuk data mahasiswa, dosen, mata kuliah, dan nilai | PHP, MySQL |
 
-- **[landing-umkm-template](https://github.com/yiaw/landing-umkm-template)**: mobile-first UMKM landing page template from one config file. [Live demo](https://yiaw.github.io/landing-umkm-template/)
-- **[kalkulator-harga-jasa](https://github.com/yiaw/kalkulator-harga-jasa)**: freelance service price calculator with a WhatsApp-ready quote summary. [Live demo](https://yiaw.github.io/kalkulator-harga-jasa/)
-- **[agent-receipt](https://github.com/yiaw/agent-receipt)**: verifiable work receipts for AI agents.
-- **[n8n-workflow-umkm](https://github.com/yiaw/n8n-workflow-umkm)**: import-ready n8n workflows for FAQ chatbots and order logging.
-- **[SundaLang](https://github.com/yiaw/SundaLang)**: a programming language in Sundanese, with a real Lexer to Parser to Interpreter pipeline and a REPL.
-- **[DDBMS E-Commerce](https://github.com/yiaw/ddbms-ecommerce)**: distributed database coursework with sharding, replication, and the Saga pattern.
-- **[PoolScout](https://github.com/yiaw/poolscout)**: explainable Solana pool risk scoring, read-only, no trading.
+## Kontribusi open source
 
-## Tools I use
+Empat pull request yang sudah merged di proyek eksternal:
 
-TypeScript, React, Rust, Python, Node.js, n8n, Cloudflare, Supabase, SQLite, and an IT Support foundation from an internship at Diskominfo Kota Sukabumi.
+- [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) — perbaikan format laporan bug dan dokumentasi perintah.
+- [NousResearch/hermes-agent-self-evolution](https://github.com/NousResearch/hermes-agent-self-evolution) — pengujian unit untuk evolusi skill.
+- [openclaw/clawhub](https://github.com/openclaw/clawhub) — dokumentasi dan perbaikan pengujian.
+- [is-a-dev/register](https://github.com/is-a-dev/register) — pendaftaran subdomain `dikri.is-a.dev`.
 
-## Contact
+Kontribusi tersebut berfokus pada dokumentasi, pengujian, dan perbaikan kecil yang terverifikasi, bukan klaim sebagai maintainer proyek-proyek tersebut.
 
-- Email: dikriana789@gmail.com
-- Portfolio: [dikri.pages.dev](https://dikri.pages.dev/)
+## Sertifikat
 
-## License
+Sertifikat yang tercatat di [LinkedIn](https://www.linkedin.com/in/dikriana/details/certifications/):
 
-MIT for the contents of this profile repository. See [LICENSE](LICENSE). Linked projects carry their own licenses in their repositories.
+| Sertifikat | Penerbit | Terbit |
+| --- | --- | --- |
+| Belajar Dasar AI | Dicoding Indonesia | Mei 2026 |
+| Belajar Dasar Pemrograman JavaScript | Dicoding Indonesia | Mei 2026 |
+| Belajar Dasar Pemrograman Web | Dicoding Indonesia | Mei 2026 |
+| Belajar Membuat Front-End Web untuk Pemula | Dicoding Indonesia | Mei 2026 |
+| Memulai Pemrograman dengan Python | Dicoding Indonesia | Mei 2026 |
+| Python Automation and Testing | Dicoding Indonesia | Mei 2026 |
+
+## Arah peran
+
+Saya mengarahkan pengembangan diri ke peran **product engineering dan AI automation**, dengan kekuatan pendukung di **Rust desktop/CLI** dan **QA automation berbasis Python + Selenium**. Langkah berikutnya adalah memperdalam pengujian otomatis, kualitas kode Rust, dan workflow agen AI melalui proyek yang dapat dibuka, diuji, dan diverifikasi publik.
+
+## Statistik GitHub
+
+![Statistik GitHub yiaw](https://github-readme-stats.vercel.app/api?username=yiaw&show_icons=true&theme=transparent)
+![Bahasa teratas yiaw](https://github-readme-stats.vercel.app/api/top-langs/?username=yiaw&layout=compact&theme=transparent)
+
+## Kontak
+
+- Portofolio: [dikri.pages.dev](https://dikri.pages.dev/)
+- LinkedIn: [linkedin.com/in/dikriana](https://www.linkedin.com/in/dikriana)
+- GitHub: [github.com/yiaw](https://github.com/yiaw)
