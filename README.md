@@ -17,6 +17,12 @@ Full portfolio: [dikri.pages.dev](https://dikri.pages.dev/)
 - **[Hiji](https://github.com/yiaw/hiji)** — released. Rust CLI that merges two git repositories into one with both commit histories preserved.
 - **[chatbot-faq-umkm](https://github.com/yiaw/chatbot-faq-umkm)** — live demo. Rule-based FAQ chatbot for Indonesian small businesses: catalog, cart, and WhatsApp order summaries. [Try it](https://yiaw.github.io/chatbot-faq-umkm/)
 
+## Open-source contributions
+
+- **[WinRust](https://github.com/HuhDept/WinRust)** (20k+ stars, Rust Windows shell) — opened the issue requesting an Indonesian UI language ([#4763](https://github.com/HuhDept/WinRust/issues/4763)), reviewed the resulting translation PR as a native speaker ([#4839](https://github.com/HuhDept/WinRust/pull/4839)), and sent a code fix for mailto URL validation ([#4886](https://github.com/HuhDept/WinRust/pull/4886)).
+- **[Baileys](https://github.com/WhiskeySockets/Baileys)** (WhatsApp library) — helping bring the documentation to Indonesian ([#3528](https://github.com/WhiskeySockets/Baileys/issues/3528)).
+- **[SpeakStill](https://github.com/speakstill/speakstill)** (AAC text-to-speech) — native-speaker review of the Indonesian urgent phrases ([#20](https://github.com/speakstill/speakstill/issues/20)).
+
 ## In development
 
 - **Kedatangan** — digital wedding invitation platform, still in development and not finished yet: six themes, RSVP, guest wishes, and personalized guest names are being built and tested. It is not a finished live product.
