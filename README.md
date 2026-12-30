@@ -2,39 +2,29 @@
 
 # Halo, saya Dikriana
 
-**Mahasiswa Informatika · Rust · Python & Selenium · Web · Otomasi AI**
-
 Saya membangun tool dan produk dari nol, lalu melabeli statusnya apa adanya. Saya belum memiliki pengalaman magang atau kerja profesional; yang ditampilkan di sini adalah bukti yang dapat diverifikasi.
 
-[![Portofolio](https://img.shields.io/badge/portofolio-dikri.pages.dev-2A9D8F?style=flat-square)](https://dikri.pages.dev/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-dikriana-0A66C2?style=flat-square)](https://www.linkedin.com/in/dikriana)
+**Arah peran:** product engineering dan AI automation, didukung QA automation.
 
-## Ringkasan dan arah peran
+## Proyek unggulan berdampak
 
-| Aspek | Keterangan |
-| --- | --- |
-| Fokus | Rust desktop/CLI, otomasi dan pengujian web, produk web, workflow AI |
-| Arah peran | Product engineering dan AI automation, didukung QA automation |
-| Terbuka untuk | Magang remote dan kolaborasi proyek yang sesuai fokus di atas |
-
-## Stack spesifik
-
-| Area | Teknologi |
-| --- | --- |
-| Rust | Rust, WebView2, Ratatui, CLI/TUI |
-| Python & Selenium | Python, Selenium, otomasi browser, pengujian web |
-| Web | TypeScript, React, Astro, HTML, CSS, JavaScript, PHP, MySQL |
-| Otomasi AI | API kompatibel OpenAI, workflow prompt, tooling agen AI |
-| Tools | Git, GitHub, Linux, Cloudflare Pages, Vercel |
-
-## Proyek unggulan
-
-| Proyek | Status | Ringkasan |
+| Proyek | Dampak | Status & tautan |
 | --- | --- | --- |
-| [Hampa](https://github.com/yiaw/hampa) | Rilis | Browser Windows ringan berbasis WebView2: tab, riwayat, bookmark, pencarian, mode gelap |
-| [Dikripedia](https://dikri.pages.dev/) | Live | Portofolio interaktif berisi proyek, timeline, dan kontak |
-| [ChatAI](https://github.com/yiaw/chatai) | Demo live | Chat AI dengan riwayat percakapan dan dukungan API kompatibel OpenAI |
-| [Hermes Agent TUI](https://github.com/yiaw/hermes-agent-tui) | Dalam pengembangan | Antarmuka terminal untuk workflow agen AI |
-| [Sistem Akademik](https://github.com/yiaw/sistem-akademik) | Proyek web | Aplikasi data mahasiswa, dosen, mata kuliah, dan nilai (PHP/MySQL) |
+| [Hampa](https://github.com/yiaw/hampa) | Browser Windows ringan dengan tab, riwayat, bookmark, pencarian, dan mode gelap | [Rilis](https://github.com/yiaw/hampa/releases) |
+| Dikripedia | Portofolio interaktif untuk menampilkan proyek, timeline, dan kontak dalam satu tempat | [Demo live](https://dikri.pages.dev/) |
+| [agent-skill-sync](https://github.com/yiaw/agent-skill-sync) | Menyinkronkan skill agen AI antar-harness dari satu sumber kebenaran | Repositori publik |
+| [libra](https://github.com/yiaw/libra) | CLI untuk mengukur apakah perubahan prompt benar-benar memperbaiki hasil agen | Repositori publik |
+| [agora](https://github.com/yiaw/agora) | CLI untuk menjalankan diskusi panel antar-agen AI | Repositori publik |
+
+## Stack dan buktinya
+
+| Stack | Bukti |
+| --- | --- |
+| Rust, WebView2, Ratatui, CLI/TUI | Hampa |
+| Python, Selenium, otomasi browser, pengujian web | agora, libra, dan sertifikat di bawah |
+| TypeScript, React, Astro, HTML, CSS, JavaScript, PHP, MySQL | Dikripedia |
+| API kompatibel OpenAI, workflow prompt, tooling agen AI | agent-skill-sync, libra, agora |
+| Git, GitHub, Linux, Cloudflare Pages, Vercel | Repositori dan demo pada tabel proyek |
 
 ## Kontribusi open source
 
