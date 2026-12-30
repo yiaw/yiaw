@@ -2,7 +2,7 @@
 
 # Hi, I am Dikriana
 
-Seventh-semester Informatics student at Universitas Muhammadiyah Sukabumi, based in Sukabumi, Indonesia. I build web products and AI tools, and I am open to remote internships in product engineering, AI automation, and Rust desktop/CLI. I build and I label every project by its real status: released work you can install or open, demos labeled as demos, and unfinished work labeled in development.
+I build Rust tools, web products, and AI automation — from zero to hero, one verified level at a time. I am open to remote internships in product engineering, AI automation, and Rust desktop/CLI. I build and I label every project by its real status: released work you can install or open, demos labeled as demos, and unfinished work labeled in development.
 
 ![Portfolio](https://img.shields.io/badge/portfolio-dikri.pages.dev-2A9D8F?style=flat-square) ![Indonesia](https://img.shields.io/badge/based_in-Indonesia-16324F?style=flat-square)
 
@@ -36,7 +36,7 @@ Full portfolio: [dikri.pages.dev](https://dikri.pages.dev/)
 - **[kalkulator-harga-jasa](https://github.com/yiaw/kalkulator-harga-jasa)**: freelance service price calculator with a WhatsApp-ready quote summary. [Live demo](https://yiaw.github.io/kalkulator-harga-jasa/)
 - **[agent-receipt](https://github.com/yiaw/agent-receipt)**: verifiable work receipts for AI agents.
 - **[n8n-workflow-umkm](https://github.com/yiaw/n8n-workflow-umkm)**: import-ready n8n workflows for FAQ chatbots and order logging.
-- **[SundaLang](https://github.com/yiaw/SundaLang)**: a programming language in Sukabumi Sundanese, with a real Lexer to Parser to Interpreter pipeline and a REPL.
+- **[SundaLang](https://github.com/yiaw/SundaLang)**: a programming language in Sundanese, with a real Lexer to Parser to Interpreter pipeline and a REPL.
 - **[DDBMS E-Commerce](https://github.com/yiaw/ddbms-ecommerce)**: distributed database coursework with sharding, replication, and the Saga pattern.
 - **[PoolScout](https://github.com/yiaw/poolscout)**: explainable Solana pool risk scoring, read-only, no trading.
 
