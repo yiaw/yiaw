@@ -6,7 +6,7 @@ Software developer working with Rust, Python, and TypeScript. I build desktop an
 
 ## Selected work
 
-- **[Hampa](https://github.com/yiaw/hampa)** — A lightweight Windows browser built with Rust and WebView2, with tabs, history, bookmarks, search, and dark mode. ([Release](https://github.com/yiaw/hampa/releases/tag/v1.0.1))
+- **[Hampa](https://github.com/yiaw/hampa)** — A lightweight Windows browser built with Rust and WebView2, with tabs, history, bookmarks, search, and dark mode. ([Release](https://github.com/yiaw/hampa/releases))
 - **[Dikripedia](https://dikri.is-a.dev/)** — Interactive portfolio built with TypeScript, React, and Astro.
 - **[skilos](https://github.com/yiaw/skilos)** — Keeps AI agent skills in sync across harnesses from a single source of truth.
 - **[libra](https://github.com/yiaw/libra)** — CLI for measuring whether a prompt change improves agent output.
