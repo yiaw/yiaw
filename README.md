@@ -8,13 +8,13 @@ Software developer working with Rust, Python, and TypeScript. I build desktop an
 
 - **[Hampa](https://github.com/yiaw/hampa)** — A lightweight Windows browser built with Rust and WebView2, with tabs, history, bookmarks, search, and dark mode. ([Release](https://github.com/yiaw/hampa/releases/tag/v1.0.1))
 - **[Dikripedia](https://dikri.is-a.dev/)** — Interactive portfolio built with TypeScript, React, and Astro.
-- **[agent-skill-sync](https://github.com/yiaw/agent-skill-sync)** — Keeps AI agent skills in sync across harnesses from a single source of truth.
+- **[skilos](https://github.com/yiaw/skilos)** — Keeps AI agent skills in sync across harnesses from a single source of truth.
 - **[libra](https://github.com/yiaw/libra)** — CLI for measuring whether a prompt change improves agent output.
 - **[agora](https://github.com/yiaw/agora)** — CLI for running panel discussions between AI agents.
 
 ## Open-source contributions
 
-Merged pull requests to [seleniumbase/SeleniumBase](https://github.com/seleniumbase/SeleniumBase/pull/4787), [browser-use/browser-use](https://github.com/browser-use/browser-use/pull/5302), [microsoft/playwright](https://github.com/microsoft/playwright/pull/42017), and [microsoft/playwright-python](https://github.com/microsoft/playwright-python/pull/3134).
+Merged pull requests to [HuhDept/WinRust](https://github.com/HuhDept/WinRust/pull/4886) ([#4937](https://github.com/HuhDept/WinRust/pull/4937), [#5007](https://github.com/HuhDept/WinRust/pull/5007), [#4899](https://github.com/HuhDept/WinRust/pull/4899)), [seleniumbase/SeleniumBase](https://github.com/seleniumbase/SeleniumBase/pull/4787), [browser-use/browser-use](https://github.com/browser-use/browser-use/pull/5302), [microsoft/playwright](https://github.com/microsoft/playwright/pull/42017), and [microsoft/playwright-python](https://github.com/microsoft/playwright-python/pull/3134).
 
 ## Certificates
 
