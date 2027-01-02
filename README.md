@@ -24,7 +24,7 @@ I build tools I use every day, from a Windows browser in Rust to AI automation f
   <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/yiaw/hampa">01 / Hampa ↗</a></h3>
-      <p>A lightweight Windows browser in Rust. Sleeping tabs, capped memory, my daily browser.</p>
+      <p>A lightweight Windows browser in Rust. Sleeping tabs, capped memory. In daily use, still pre-1.0.</p>
       <p><code>Rust</code> <code>Windows</code> <code>WebView2</code></p>
     </td>
     <td width="50%" valign="top">
@@ -40,9 +40,9 @@ I build tools I use every day, from a Windows browser in Rust to AI automation f
       <p><code>Python</code> <code>CLI</code> <code>PyPI</code></p>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://dikri.pages.dev/">04 / Dikripedia ↗</a></h3>
-      <p>My portfolio. The work above, presented properly, with a WhatsApp button that actually gets clicked.</p>
-      <p><code>React</code> <code>TypeScript</code> <code>Cloudflare</code></p>
+      <h3><a href="https://kedatangan.my.id/">04 / Kedatangan ↗</a></h3>
+      <p>Digital wedding invitations, live. 18 themes, RSVP, guest wishes, one fixed price.</p>
+      <p><code>TypeScript</code> <code>Cloudflare</code> <code>Live product</code></p>
     </td>
   </tr>
 </table>
